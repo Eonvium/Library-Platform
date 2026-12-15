@@ -1,0 +1,13 @@
+curl-8.17.0/COPYING
+curl-8.17.0/README
+curl-8.17.0/docs/README.md
+curl-8.17.0/docs/examples/README.md
+curl-8.17.0/docs/internals/README.md
+curl-8.17.0/include/README.md
+curl-8.17.0/packages/OS400/README.OS400
+curl-8.17.0/packages/README.md
+curl-8.17.0/packages/vms/readme
+curl-8.17.0/plan9/README
+curl-8.17.0/projects/README.md
+curl-8.17.0/tests/tunit/README.md
+curl-8.17.0/tests/unit/README.md
