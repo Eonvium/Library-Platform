@@ -1,0 +1,7 @@
+4b31960309a54ca7fc16503f709c691596ab8f344c72c63b376ba7560004f422  ./ADMISSION-CANDIDATE.tsv
+cd78b938fcc5624f1643900b2eb4c0b0ed9a679d58905448a9aa0b838a1c846e  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+edb59fa23994e405fdc5b400afdf5820ae6160b94f35e3dc3da4457a16e89753  ./source/libXext-1.3.6.tar.xz
+94252a0e87140f52c9178116868e675197d14e2861781b0c13f8e51eb5f5d6d4  ./source/libXext-1.3.6.tar.xz.contents.txt
+c08ffdbe780e37e0cfda6aeb1fc2d32c3592fb3fc02eb97d2671d1a3e967f5de  ./source/libXext-1.3.6.tar.xz.effective-url.txt
+bbab0155755a606ebe1b766d9f4a8faac5193d800575de52daecc33c1bba2e21  ./source/libXext-1.3.6.tar.xz.license-paths.txt
