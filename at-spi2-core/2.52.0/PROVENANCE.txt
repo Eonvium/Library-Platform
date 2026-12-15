@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=at-spi2-core
+Version=2.52.0
+Upstream=https://download.gnome.org/sources/at-spi2-core/2.52/at-spi2-core-2.52.0.tar.xz
+ReleaseRef=at-spi2-core-2.52.0.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:23Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=0ac3fc8320c8d01fa147c272ba7fa03806389c6b03d3c406d0823e30e35ff5ab
+ArchiveBytesPreserved=yes

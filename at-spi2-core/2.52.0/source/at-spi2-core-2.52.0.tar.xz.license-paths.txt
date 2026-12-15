@@ -1,0 +1,7 @@
+at-spi2-core-2.52.0/COPYING
+at-spi2-core-2.52.0/README.md
+at-spi2-core-2.52.0/README.msvc
+at-spi2-core-2.52.0/bus/README.md
+at-spi2-core-2.52.0/ci/README.md
+at-spi2-core-2.52.0/tests/at-spi2-atk/README
+at-spi2-core-2.52.0/tests/atk/README
