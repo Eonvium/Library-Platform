@@ -1,0 +1,3 @@
+xtrans-1.5.2/COPYING
+xtrans-1.5.2/AUTHORS
+xtrans-1.5.2/README.md
