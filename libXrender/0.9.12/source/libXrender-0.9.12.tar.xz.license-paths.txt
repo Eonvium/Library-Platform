@@ -1,0 +1,3 @@
+libXrender-0.9.12/COPYING
+libXrender-0.9.12/README.md
+libXrender-0.9.12/AUTHORS

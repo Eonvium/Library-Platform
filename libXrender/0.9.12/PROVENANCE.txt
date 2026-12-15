@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libXrender
+Version=0.9.12
+Upstream=https://www.x.org/releases/individual/lib/libXrender-0.9.12.tar.xz
+ReleaseRef=libXrender-0.9.12.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:25Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=b832128da48b39c8d608224481743403ad1691bf4e554e4be9c174df171d1b97
+ArchiveBytesPreserved=yes
