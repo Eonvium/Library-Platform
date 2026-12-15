@@ -1,0 +1,7 @@
+48cbfdd3ed376a76ce4fe3e508a3b193158a79d27c3fad608caf6adbc1db0725  ./ADMISSION-CANDIDATE.tsv
+1cee6fef4456136a32f9896812777494783b0584e666f2636a40d3efb284c0fd  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+fa026f9bb0124f4d6c808f9aef4057aad65e7b35d8ff43951cef0abe06bb9a9a  ./source/libX11-1.8.12.tar.xz
+c4e2dd10148888b69f3f4e400b2c406d74394caa32c9d9367840e7037ac4aebc  ./source/libX11-1.8.12.tar.xz.contents.txt
+7b365e167e4f2f49261d1b8998064a236ddc22a302bd081e45aabe94504b73e9  ./source/libX11-1.8.12.tar.xz.effective-url.txt
+4805716cd3b6005c51fbfaf23572899785f84287f2018fabe1d4f4b5373d80cc  ./source/libX11-1.8.12.tar.xz.license-paths.txt

@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libX11
+Version=1.8.12
+Upstream=https://www.x.org/releases/individual/lib/libX11-1.8.12.tar.xz
+ReleaseRef=libX11-1.8.12.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:19Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=fa026f9bb0124f4d6c808f9aef4057aad65e7b35d8ff43951cef0abe06bb9a9a
+ArchiveBytesPreserved=yes

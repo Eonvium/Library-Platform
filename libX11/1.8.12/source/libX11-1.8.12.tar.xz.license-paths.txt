@@ -1,0 +1,5 @@
+libX11-1.8.12/AUTHORS
+libX11-1.8.12/COPYING
+libX11-1.8.12/src/xlibi18n/lcUniConv/README
+libX11-1.8.12/src/xlibi18n/lcUniConv/COPYRIGHT
+libX11-1.8.12/README.md
