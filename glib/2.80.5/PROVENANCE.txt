@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=glib
+Version=2.80.5
+Upstream=https://download.gnome.org/sources/glib/2.80/glib-2.80.5.tar.xz
+ReleaseRef=glib-2.80.5.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:19Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=9f23a9de803c695bbfde7e37d6626b18b9a83869689dd79019bf3ae66c3e6771
+ArchiveBytesPreserved=yes

@@ -1,0 +1,15 @@
+glib-2.80.5/.gitlab-ci/README.md
+glib-2.80.5/COPYING
+glib-2.80.5/LICENSES/LicenseRef-old-glib-tests.txt
+glib-2.80.5/README.md
+glib-2.80.5/docs/reference/AUTHORS
+glib-2.80.5/docs/reference/COPYING
+glib-2.80.5/fuzzing/README.md
+glib-2.80.5/girepository/cmph/README-CMPH-IMPORT.txt
+glib-2.80.5/glib/dirent/README
+glib-2.80.5/glib/gnulib/README
+glib-2.80.5/glib/libcharset/README
+glib-2.80.5/gmodule/AUTHORS
+glib-2.80.5/gmodule/COPYING
+glib-2.80.5/subprojects/gvdb/COPYING
+glib-2.80.5/subprojects/gvdb/README.md
