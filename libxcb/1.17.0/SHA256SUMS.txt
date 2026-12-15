@@ -1,0 +1,7 @@
+06908859e3fd5b475420657aeb19fd78abdcfc2e19a3ca5ee6349545700b0199  ./ADMISSION-CANDIDATE.tsv
+583c5298f294f66f3b6211e63e066e19198327bc9a8e4eeb70cca56fbe8434f9  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+599ebf9996710fea71622e6e184f3a8ad5b43d0e5fa8c4e407123c88a59a6d55  ./source/libxcb-1.17.0.tar.xz
+b1c9e2b44bf83b328e15dc9551ba1a79e539bc0ac69c795f018b2bf212add4dd  ./source/libxcb-1.17.0.tar.xz.contents.txt
+a18a1b6883cb06cc207c9378ea6839484d02a24a82a7cdb7b7036ef90bb59a1d  ./source/libxcb-1.17.0.tar.xz.effective-url.txt
+6bb43786d1c563ca628d7c59aa2b15ea99798bd3b20ec45eda6dbc8b78d3cd58  ./source/libxcb-1.17.0.tar.xz.license-paths.txt
