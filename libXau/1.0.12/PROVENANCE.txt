@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libXau
+Version=1.0.12
+Upstream=https://www.x.org/releases/individual/lib/libXau-1.0.12.tar.xz
+ReleaseRef=libXau-1.0.12.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:38Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=74d0e4dfa3d39ad8939e99bda37f5967aba528211076828464d2777d477fc0fb
+ArchiveBytesPreserved=yes
