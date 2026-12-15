@@ -1,0 +1,3 @@
+libXrandr-1.5.4/README.md
+libXrandr-1.5.4/AUTHORS
+libXrandr-1.5.4/COPYING
