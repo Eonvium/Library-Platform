@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=c84bc9459357a40e46e2fec0408d04fbdde2c973
+OriginalReviewPackageSHA256=17352dc50877fb408330764bdca84be8feaab795548096d376852226cc3e26ff
+OriginalReviewPackage=Library-Platform/libepoxy-1.5.10-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

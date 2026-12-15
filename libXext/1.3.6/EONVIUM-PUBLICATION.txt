@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=edb59fa23994e405fdc5b400afdf5820ae6160b94f35e3dc3da4457a16e89753
+OriginalReviewPackageSHA256=8b7d8f119265c1a05493524dd9dbc92ac05772ac113214b46cb90fd8c2ae75d1
+OriginalReviewPackage=Library-Platform/libXext-1.3.6-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=5094d1f0fcc1828cb1696d0d39d9e866ae32520c54d01f618f1a3c1e30c2085c
+OriginalReviewPackageSHA256=a9bcd1f1d7c84f7824ff3ce2db7f6d544f3902c78a0d2072eaa28f0b347a501d
+OriginalReviewPackage=Library-Platform/libXinerama-1.1.5-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

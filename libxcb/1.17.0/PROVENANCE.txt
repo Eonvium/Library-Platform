@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libxcb
+Version=1.17.0
+Upstream=https://xcb.freedesktop.org/dist/libxcb-1.17.0.tar.xz
+ReleaseRef=libxcb-1.17.0.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:41Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=599ebf9996710fea71622e6e184f3a8ad5b43d0e5fa8c4e407123c88a59a6d55
+ArchiveBytesPreserved=yes

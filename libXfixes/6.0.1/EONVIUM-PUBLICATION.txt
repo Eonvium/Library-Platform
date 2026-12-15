@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=b695f93cd2499421ab02d22744458e650ccc88c1d4c8130d60200213abc02d58
+OriginalReviewPackageSHA256=33b70335b128c6a17cc3d9169ec33d04415a6cb49297ff408c0e2d6ef9fa0582
+OriginalReviewPackage=Library-Platform/libXfixes-6.0.1-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

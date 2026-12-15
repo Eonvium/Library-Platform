@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=74d0e4dfa3d39ad8939e99bda37f5967aba528211076828464d2777d477fc0fb
+OriginalReviewPackageSHA256=b2e60ea0a556c04a3183a4fdd7c5b03d8c45e38f7332fea28d7520728b7c25ef
+OriginalReviewPackage=Library-Platform/libXau-1.0.12-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

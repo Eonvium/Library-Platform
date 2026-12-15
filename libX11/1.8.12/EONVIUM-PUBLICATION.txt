@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=fa026f9bb0124f4d6c808f9aef4057aad65e7b35d8ff43951cef0abe06bb9a9a
+OriginalReviewPackageSHA256=386a3164eaf6064bebd72871c4b3b3c4ed3e16cbb8f6c39aadac8250f6aadd48
+OriginalReviewPackage=Library-Platform/libX11-1.8.12-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

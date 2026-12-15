@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=0ac3fc8320c8d01fa147c272ba7fa03806389c6b03d3c406d0823e30e35ff5ab
+OriginalReviewPackageSHA256=29ef6a7f7d92e525c7c83b186f94fa0de976135a57a0515d4447e245a01ccac3
+OriginalReviewPackage=Library-Platform/at-spi2-core-2.52.0-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

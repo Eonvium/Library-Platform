@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=372225fd40815b8423547f5d890c5debc72e88b91088fbfb13158c20495ccb59
+OriginalReviewPackageSHA256=08789ebda565246a857e14b6cc617d61b825ab1133aeec523e8d03184b437ded
+OriginalReviewPackage=Library-Platform/xorgproto-2024.1-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

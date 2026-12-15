@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=xtrans
+Version=1.5.2
+Upstream=https://www.x.org/releases/individual/lib/xtrans-1.5.2.tar.xz
+ReleaseRef=xtrans-1.5.2.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:46Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=5c5cbfe34764a9131d048f03c31c19e57fb4c682d67713eab6a65541b4dff86c
+ArchiveBytesPreserved=yes

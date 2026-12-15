@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=76740e0c4583ae49675e7ba8213d31ee09aa00d2
+OriginalReviewPackageSHA256=0736dc0b12ce4fda063ad851f69ae20810539242063c1155fcbd100a1c7be5c7
+OriginalReviewPackage=Library-Platform/libxkbcommon-1.8.0-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

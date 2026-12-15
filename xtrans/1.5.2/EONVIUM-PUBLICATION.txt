@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=5c5cbfe34764a9131d048f03c31c19e57fb4c682d67713eab6a65541b4dff86c
+OriginalReviewPackageSHA256=6818cc3f92b1aada7e64d01cef0229ef168e9dcd076fb7081af9485e348cc2d9
+OriginalReviewPackage=Library-Platform/xtrans-1.5.2-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libepoxy
+Version=1.5.10
+Upstream=https://github.com/anholt/libepoxy.git
+ReleaseRef=1.5.10
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:23Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=c84bc9459357a40e46e2fec0408d04fbdde2c973

@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=b832128da48b39c8d608224481743403ad1691bf4e554e4be9c174df171d1b97
+OriginalReviewPackageSHA256=0f36770e5b9839b896d511ad7812aea23ef80d62a92fb96909c3068d196e89bd
+OriginalReviewPackage=Library-Platform/libXrender-0.9.12-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

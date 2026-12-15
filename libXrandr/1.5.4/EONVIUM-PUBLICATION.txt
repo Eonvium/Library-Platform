@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=1ad5b065375f4a85915aa60611cc6407c060492a214d7f9daf214be752c3b4d3
+OriginalReviewPackageSHA256=7cd6f162e55c9bafdce28b784918a586d11fb3e5af2f3aa15e0669411ae9acce
+OriginalReviewPackage=Library-Platform/libXrandr-1.5.4-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

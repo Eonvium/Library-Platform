@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libXrandr
+Version=1.5.4
+Upstream=https://www.x.org/releases/individual/lib/libXrandr-1.5.4.tar.xz
+ReleaseRef=libXrandr-1.5.4.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:29Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=1ad5b065375f4a85915aa60611cc6407c060492a214d7f9daf214be752c3b4d3
+ArchiveBytesPreserved=yes

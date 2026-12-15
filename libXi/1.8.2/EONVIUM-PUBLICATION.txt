@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=d0e0555e53d6e2114eabfa44226ba162d2708501a25e18d99cfb35c094c6c104
+OriginalReviewPackageSHA256=7abdbbc397460e4a000612fc5e6c7756ed5cb5fbf5f0550af50851500156730b
+OriginalReviewPackage=Library-Platform/libXi-1.8.2-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

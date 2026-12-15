@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libXtst
+Version=1.2.5
+Upstream=https://www.x.org/releases/individual/lib/libXtst-1.2.5.tar.xz
+ReleaseRef=libXtst-1.2.5.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:34Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=b50d4c25b97009a744706c1039c598f4d8e64910c9fde381994e1cae235d9242
+ArchiveBytesPreserved=yes

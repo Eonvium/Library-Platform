@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=9f23a9de803c695bbfde7e37d6626b18b9a83869689dd79019bf3ae66c3e6771
+OriginalReviewPackageSHA256=220880634f6f788968cd2787e5bf807af627d4925fde019daaf9f83a1e390259
+OriginalReviewPackage=Library-Platform/glib-2.80.5-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

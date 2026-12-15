@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=b50d4c25b97009a744706c1039c598f4d8e64910c9fde381994e1cae235d9242
+OriginalReviewPackageSHA256=172391df270259972e21de0a8f0adf6de0f4b154acad2cb1b46d575896442440
+OriginalReviewPackage=Library-Platform/libXtst-1.2.5-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

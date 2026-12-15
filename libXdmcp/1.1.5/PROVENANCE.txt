@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Platform
+Library=libXdmcp
+Version=1.1.5
+Upstream=https://www.x.org/releases/individual/lib/libXdmcp-1.1.5.tar.xz
+ReleaseRef=libXdmcp-1.1.5.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:39Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=d8a5222828c3adab70adf69a5583f1d32eb5ece04304f7f8392b6a353aa2228c
+ArchiveBytesPreserved=yes
