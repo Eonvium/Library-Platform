@@ -1,0 +1,2 @@
+libXinerama-1.1.5/COPYING
+libXinerama-1.1.5/README.md

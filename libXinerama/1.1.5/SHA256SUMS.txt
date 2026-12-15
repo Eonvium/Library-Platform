@@ -1,0 +1,7 @@
+eb70d896011c0ab9fbcff575a6da06b75d0843f4f343286acf650004a1534e3a  ./ADMISSION-CANDIDATE.tsv
+94938d41f27a57637eeff7f1ceac2ca83edfeafd5cb524c78b74d8d70db49e5c  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+5094d1f0fcc1828cb1696d0d39d9e866ae32520c54d01f618f1a3c1e30c2085c  ./source/libXinerama-1.1.5.tar.xz
+673789df6a3d2cf4af3cfd5d46504dd0a5862de337019bd3cec122b65118880f  ./source/libXinerama-1.1.5.tar.xz.contents.txt
+4dfb6cdfe48477aa250ec1bb02ce85583e46d03ad27722858fc3ce67c74d0250  ./source/libXinerama-1.1.5.tar.xz.effective-url.txt
+265d3929ab24718201d761b8976b0ed44c989bf05da392787636d329995d406f  ./source/libXinerama-1.1.5.tar.xz.license-paths.txt
