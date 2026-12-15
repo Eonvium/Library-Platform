@@ -1,0 +1,3 @@
+libXdmcp-1.1.5/README.md
+libXdmcp-1.1.5/COPYING
+libXdmcp-1.1.5/AUTHORS
