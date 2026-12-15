@@ -1,0 +1,11 @@
+dbus-1.14.10/README.launchd
+dbus-1.14.10/README.cygwin
+dbus-1.14.10/README.wince
+dbus-1.14.10/README.win
+dbus-1.14.10/README.valgrind
+dbus-1.14.10/README.cmake
+dbus-1.14.10/README
+dbus-1.14.10/COPYING
+dbus-1.14.10/AUTHORS
+dbus-1.14.10/test/data/sha-1/Readme.txt
+dbus-1.14.10/cmake/modules/COPYING-CMAKE-SCRIPTS
