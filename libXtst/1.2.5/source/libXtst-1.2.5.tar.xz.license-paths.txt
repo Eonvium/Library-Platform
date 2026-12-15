@@ -1,0 +1,2 @@
+libXtst-1.2.5/README.md
+libXtst-1.2.5/COPYING
