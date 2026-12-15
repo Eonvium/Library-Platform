@@ -1,0 +1,3 @@
+libXfixes-6.0.1/AUTHORS
+libXfixes-6.0.1/COPYING
+libXfixes-6.0.1/README.md
